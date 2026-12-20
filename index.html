@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yang Song | Alibaba Cloud</title>
+<meta name="description" content="Yang Song leads a cloud networking research team at Alibaba Cloud. Research areas and publications.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a5d75'/%3E%3Ctext x='16' y='21.5' font-family='system-ui,sans-serif' font-size='14' font-weight='700' text-anchor='middle' fill='%23fff'%3EYS%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fcfcfb;
+    --ink: #1b1f23;
+    --muted: #5b6570;
+    --rule: #e2e5e7;
+    --accent: #0a5d75;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171a;
+      --ink: #e6e8ea;
+      --muted: #9aa3ab;
+      --rule: #2b3035;
+      --accent: #7fc8de;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 4.5rem 1.5rem 3.5rem; }
+
+  h1 { margin: 0; font-size: 2.1rem; line-height: 1.15; font-weight: 650; letter-spacing: -0.015em; }
+  .role { margin: .45rem 0 0; color: var(--muted); }
+  .nw { white-space: nowrap; }
+  .links { margin: .6rem 0 0; font-size: .95rem; }
+
+  h2 {
+    margin: 3rem 0 1rem;
+    padding-top: 1.15rem;
+    border-top: 1px solid var(--rule);
+    font-size: 1.15rem;
+    font-weight: 650;
+  }
+  h3 { margin: 1.9rem 0 .35rem; font-size: .95rem; font-weight: 600; color: var(--muted); }
+  h2 + h3 { margin-top: 0; }
+  p { margin: 0 0 .9rem; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+
+  .areas { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 2.5rem; }
+  .areas li { break-inside: avoid; padding: .18rem 0; }
+
+  .pubs { list-style: none; margin: 0; padding: 0; }
+  .pubs li { display: grid; grid-template-columns: 7.75rem 1fr; column-gap: 1rem; padding: .65rem 0; }
+  .pubs li > div { min-width: 0; }
+  .venue {
+    font: 500 .8rem/2.05 ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  .title { display: block; color: var(--ink); font-weight: 600; line-height: 1.4; }
+  a.title { text-decoration-color: var(--rule); }
+  a.title:hover { color: var(--accent); text-decoration-color: currentColor; }
+
+  /* Author lists show one line; click a list to expand it. */
+  .authors, .note { margin: .2rem 0 0; font-size: .875rem; color: var(--muted); }
+  .authors summary { cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .authors[open] summary { white-space: normal; }
+  .authors b { color: var(--ink); font-weight: 600; }
+
+  footer { margin-top: 3.5rem; padding-top: 1.15rem; border-top: 1px solid var(--rule); font-size: .875rem; color: var(--muted); }
+
+  @media (max-width: 34rem) {
+    main { padding-top: 3rem; }
+    .areas { columns: 1; }
+    .pubs li { grid-template-columns: 1fr; }
+    .venue { line-height: 1.6; }
+  }
+  @media print {
+    .authors summary { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>Yang Song</h1>
+    <p class="role">Cloud Networking Research, <span class="nw">Alibaba Cloud</span></p>
+    <p class="links">
+      <a href="https://orcid.org/0009-0008-2611-757X">ORCID</a>
+      <!-- Add more links here when ready, for example:
+      · <a href="mailto:YOUR_EMAIL">Email</a>
+      · <a href="YOUR_GOOGLE_SCHOLAR_URL">Google Scholar</a>
+      -->
+    </p>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>Yang Song leads a cloud networking research team at Alibaba Cloud. She and her team work on the network infrastructure of a hyperscale public cloud: virtual private cloud (VPC) networks, virtual switching on SmartNICs and DPUs, cloud gateways and load balancers, network function virtualization, service mesh, and network reliability.</p>
+    <p>Her research is grounded in production systems at Alibaba Cloud and has appeared at venues such as SIGCOMM and NSDI. Current directions include networking for LLM inference clusters and for AI agent sandboxes.</p>
+  </section>
+
+  <section>
+    <h2>Research areas</h2>
+    <ul class="areas">
+      <li>Inference cluster networking</li>
+      <li>Agent sandbox networking</li>
+      <li>LLM agent tool access gateways</li>
+      <li>VPC networks and overlay transport</li>
+      <li>SmartNIC and DPU virtual switching</li>
+      <li>Cloud gateways and load balancing</li>
+      <li>Network function virtualization</li>
+      <li>Service mesh and container networking</li>
+      <li>Network reliability and measurement</li>
+      <li>Network control plane and testing</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+
+    <h3>Conference papers</h3>
+    <ul class="pubs">
+      <li>
+        <span class="venue">NSDI ’27</span>
+        <div>
+          <span class="title">A Decade Behind the Scenes: Evolving Layer-4 Load Balancers in Alibaba Cloud</span>
+          <details class="authors"><summary>Chengyuan Huang, Rong Wen, Shuai Jin, Qingzheng Hou, Yahua Li, Kaiken Li, Shize Zhang, Enge Song, Bengbeng Xue, Donglin Lai, Jin Ke, Xiaoqing Sun, Jianyuan Lu, <b>Yang Song</b>, Xing Li, Zhigang Zong, Biao Lyu, Shunmin Zhu, Tian Pan, Xiaoliang Wang, Dehui Wei, Qingkai Meng, Peirui Cao, Keqiang He, Chen Tian, Guihai Chen</summary></details>
+          <p class="note">To appear.</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">NSDI ’27</span>
+        <div>
+          <span class="title">Revisiting Cloud-Scale Layer-4 Load Balancers</span>
+          <p class="note">To appear.</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">ATC ’26</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3828523.3857007">Scaling LLM Agent Tool Access: The MCP Gateway</a>
+          <details class="authors"><summary>Mingxin Li, Enge Song, Yueshang Zuo, Xiaodong Liu, Rong Wen, Qiang Fu, Gianni Antichi, Jian He, Jing Tie, Zhou Shao, Xiaobo Xue, Xiong Xiao, Luyao Zhong, Shaokai Zhang, Jiangu Zhao, Jianyuan Lu, Shize Zhang, Xiaoqing Sun, Changgang Zheng, Zihao Fan, Haonan Li, Tian Pan, Xiaomin Wu, <b>Yang Song</b>, Xing Li, Biao Lyu, Meng Li, Haipeng Dai, Guihai Chen, Shunmin Zhu</summary></details>
+          <p class="note">Poster at <a href="https://doi.org/10.1145/3820441.3821235">APNet ’26</a>.</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">SIGCOMM ’26</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3789240.3829154">Spillway: Orchestrating DPU and Host into a Unified vSwitching Fabric</a>
+          <details class="authors"><summary>Xiaochong Jiang, Dian Fan, Yilong Lv, Naixuan Guan, Qiming Zhao, Sihan Fu, Ye Yang, Yu Zhou, Xuyang Ge, Denghui Wu, Yibin Shen, Guochun Hong, Zhipeng Zhang, Yijian Dong, Yiquan Chen, Shaoliang An, Zhixiong Guo, Yixin Xie, Yisong Qiao, Hongwei Ding, Haitao Jiang, Yimin Liu, Tao Shen, Baosheng Wang, Shize Zhang, Bowen Yang, Zikang Chen, Xiaomin Wu, Rong Wen, <b>Yang Song</b>, Jun Liang, Zhigang Zong, Xing Li, Chengkun Wei, Shunmin Zhu, Wenzhi Chen</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">IWQoS ’26</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1109/iwqos70441.2026.11661084">SOPSmith: Forging Executable SOPs for LLM-Driven GPU Cluster Network Diagnosis</a>
+          <details class="authors"><summary>Guoyao Yu, Xiaoqing Sun, Ziqi Huang, Yangyang Shi, Xiong Xiao, <b>Yang Song</b>, Xing Li, Biao Lyu, Zhenguang Liu, Qinming He</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">NSDI ’26</span>
+        <div>
+          <a class="title" href="https://www.usenix.org/conference/nsdi26/presentation/fan">Bifrost: Alibaba’s Next-Generation VPC Network with High-Performance Multipath Reliable Transport</a>
+          <details class="authors"><summary>Zihao Fan, Xing Li, Ye Yang, Bo Jiang, Bowen Yang, Yilong Lv, Yuke Hong, Yinian Zhou, Junnan Cai, Jiayue Xu, Yunrui Hu, Zhao Gao, Ke Sun, Yimin Liu, Xiangdong Zhang, Enge Song, Jianyuan Lu, Xiaoqing Sun, Shize Zhang, Haonan Li, Mingxin Li, Changgang Zheng, <b>Yang Song</b>, Jun Liang, Biao Lyu, Rong Wen, Zhigang Zong, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">NSDI ’26</span>
+        <div>
+          <a class="title" href="https://www.usenix.org/conference/nsdi26/presentation/sun">ZooRoute: Enhancing Cloud-Scale Network Reliability via Candidate Path Provisioning and Overlay Proactive Rerouting</a>
+          <details class="authors"><summary>Xiaoqing Sun, Xing Li, Xionglie Wei, Tian Pan, Ju Zhang, Bowen Yang, Yi Wang, Ye Yang, Yu Qi, Le Yu, Chenhao Jia, Zhanlong Zhang, Xinyu Chen, Xiaobo Xue, Jianyuan Lu, Shize Zhang, Enge Song, <b>Yang Song</b>, Rong Wen, Biao Lyu, Yang Xu, Shunmin Zhu</summary></details>
+          <p class="note">Extended abstract at <a href="https://doi.org/10.1145/3718958.3750483">SIGCOMM ’25</a>.</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">NSDI ’26</span>
+        <div>
+          <a class="title" href="https://www.usenix.org/conference/nsdi26/presentation/li-haonan">CStar Gateway: Augmenting Public Cloud Infrastructure for Heterogeneous Network Function Virtualization</a>
+          <details class="authors"><summary>Haonan Li, Tian Pan, Jin Ke, Baohai Hu, Changgang Zheng, Enge Song, Zhi Xu, Ye Yang, Bowen Yang, Donglin Lai, Yisong Qiao, Bengbeng Xue, Jianyuan Lu, Xiaoqing Sun, Shize Zhang, Zihao Fan, Mingxin Li, <b>Yang Song</b>, Jun Liang, Xionglie Wei, Biao Lyu, Rong Wen, Zhigang Zong, Jiao Zhang, Tao Huang, Shunmin Zhu</summary></details>
+          <p class="note">Earlier version at <a href="https://doi.org/10.1145/3735358.3735361">APNet ’25</a>.</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">ICSE-SEIP ’26</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3786583.3786855">Enabling Black-box RPC-API Testing with Multi-Agent Reinforcement Learning and LLMs: An Industry Case Study</a>
+          <details class="authors"><summary>Xiaoqing Sun, Zhou Shao, Xiaonan Shi, Shiliang Xiao, Chao Ma, Xiaobo Xue, Jianyuan Lu, Shize Zhang, Enge Song, <b>Yang Song</b>, Xing Li, Chongrong Fang, Chunrong Fang, Biao Lyu, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">SIGCOMM ’25</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3718958.3750466">Nezha: SmartNIC-based Virtual Switch Load Sharing</a>
+          <details class="authors"><summary>Xing Li, Enge Song, Bowen Yang, Tian Pan, Ye Yang, Qiang Fu, <b>Yang Song</b>, Yilong Lv, Zikang Chen, Jianyuan Lu, Shize Zhang, Xiaoqing Sun, Rong Wen, Xionglie Wei, Biao Lyu, Zhigang Zong, Qinming He, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">SIGCOMM ’25</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3718958.3750469">Hermes: Enhancing Layer-7 Cloud Load Balancers with Userspace-Directed I/O Event Notification</a>
+          <details class="authors"><summary>Tian Pan, Enge Song, Yueshang Zuo, Shaokai Zhang, <b>Yang Song</b>, Jiangu Zhao, Wengang Hou, Jianyuan Lu, Xiaoqing Sun, Shize Zhang, Ye Yang, Jiao Zhang, Tao Huang, Biao Lyu, Xing Li, Rong Wen, Zhigang Zong, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">SIGCOMM ’25</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3718958.3750473">Albatross: A Containerized Cloud Gateway Platform with FPGA-accelerated Packet-level Load Balancing</a>
+          <details class="authors"><summary>Jianyuan Lu, Shunmin Zhu, Jun Liang, Yuxiang Lin, Tian Pan, Yisong Qiao, <b>Yang Song</b>, Wenqiang Su, Yixin Xie, Yanqiang Li, Enge Song, Shize Zhang, Xiaoqing Sun, Rong Wen, Xionglie Wei, Biao Lyu, Xing Li</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">EuroSys ’25</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3689031.3696066">FastIOV: Fast Startup of Passthrough Network I/O Virtualization for Secure Containers</a>
+          <details class="authors"><summary>Yunzhuo Liu, Junchen Guo, Bo Jiang, <b>Yang Song</b>, Pengyu Zhang, Rong Wen, Biao Lyu, Shunmin Zhu, Xinbing Wang</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">IMC ’24</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3646547.3688436">Understanding Network Startup for Secure Containers in Multi-Tenant Clouds: Performance, Bottleneck and Optimization</a>
+          <details class="authors"><summary>Yunzhuo Liu, Junchen Guo, Bo Jiang, Pengyu Zhang, Xiaoqing Sun, <b>Yang Song</b>, Wei Ren, Zhiyuan Hou, Biao Lyu, Rong Wen, Shunmin Zhu, Xinbing Wang</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">SIGCOMM ’24</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3651890.3672221">Canal Mesh: A Cloud-Scale Sidecar-Free Multi-Tenant Service Mesh Architecture</a>
+          <details class="authors"><summary>Enge Song, <b>Yang Song</b>, Chengyun Lu, Tian Pan, Shaokai Zhang, Jianyuan Lu, Jiangu Zhao, Xining Wang, Xiaomin Wu, Minglan Gao, Zongquan Li, Ziyang Fang, Biao Lyu, Pengyu Zhang, Rong Wen, Li Yi, Zhigang Zong, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">ATC ’24</span>
+        <div>
+          <a class="title" href="https://www.usenix.org/conference/atc24/presentation/xu-tingting">CyberStar: Simple, Elastic and Cost-Effective Network Functions Management in Cloud Network at Scale</a>
+          <details class="authors"><summary>Tingting Xu, Bengbeng Xue, <b>Yang Song</b>, Xiaomin Wu, Xiaoxin Peng, Yilong Lyu, Xiaoliang Wang, Chen Tian, Baoliu Ye, Camtu Nguyen, Biao Lyu, Rong Wen, Zhigang Zong, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+    </ul>
+
+    <h3>Journal and workshop papers</h3>
+    <ul class="pubs">
+      <li>
+        <span class="venue">ToN ’26</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1109/ton.2026.3708920">A Tree-Based Cloud Network Controller at Scale</a>
+          <details class="authors"><summary>Biao Lyu, Enge Song, Tian Pan, Qiang Fu, Jianyuan Lu, Shize Zhang, Xiaoqing Sun, Lei Gao, Chenxiao Wang, Mi Peng, Chao Ma, Han Xiao, Yong Pan, Xiuheng Chen, Yandong Duan, Weisheng Wang, Jinpeng Long, Yanfeng Wang, Kunpeng Zhou, Pengyu Zhang, <b>Yang Song</b>, Zhigang Zong, Xing Li, Rong Wen, Guangwang Li, Peng Cheng, Jiming Chen, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">APNet ’26</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3820441.3820459">Integrating AI Clusters into Virtual Private Cloud</a>
+          <details class="authors"><summary>Yinhe Wang, Xing Li, Enge Song, Zihao Fan, Changgang Zheng, Haonan Li, Shengyao Gao, Juncheng Xiang, Ye Yang, Junnan Cai, Chang Liu, Haoxiang Pan, <b>Yang Song</b>, Yilong Lv, Qiang Fu, Zhigang Zong, Heng Pan, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">APNet ’26</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3820441.3820442">Single-Core Hotspots on Your VNF? Break Them Up!</a>
+          <details class="authors"><summary>Changgang Zheng, Bowen Yang, Jin Ke, Ye Yang, Enge Song, Haonan Li, Zihao Fan, Mingxin Li, Yilong Lv, Yisong Qiao, Jun Liang, Donglin Lai, Bengbeng Xue, <b>Yang Song</b>, Xing Li, Rong Wen, Zhigang Zong, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">APNet ’26</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3820441.3820474">Zephyr: A Zero-loss and Transparent TLS Connection Migration Framework</a>
+          <details class="authors"><summary>Jiazhen Xu, Chengcheng Yu, Yueshang Zuo, Enge Song, Shaokai Zhang, Jiangu Zhao, Tian Pan, <b>Yang Song</b>, Xing Li, Rong Wen, Chengkun Wei, Shunmin Zhu, Wenzhi Chen</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">TCC ’25</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1109/tcc.2025.3595172">Cloud Load Balancers Need to Stay Off the Data Path</a>
+          <details class="authors"><summary>Yuchen Zhang, Shuai Jin, Zhenyu Wen, Shibo He, Qingzheng Hou, <b>Yang Song</b>, Zhigang Zong, Xiaomin Wu, Bengbeng Xue, Chenghao Sun, Ku Li, Xing Li, Biao Lyu, Rong Wen, Jiming Chen, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">APNet ’25</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3735358.3735393">Understanding the Long Tail Latency of TCP in Large-Scale Cloud Networks</a>
+          <details class="authors"><summary>Zihao Fan, Enge Song, Bo Jiang, <b>Yang Song</b>, Yuke Hong, Bowen Yang, Yilong Lv, Yinian Zhou, Junnan Cai, Chao Wang, Yi Wang, Yehao Feng, Dian Fan, Ye Yang, Shize Zhang, Xiaoqing Sun, Jianyuan Lu, Xing Li, Jun Liang, Biao Lyu, Zhigang Zong, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+      <li>
+        <span class="venue">FMANO ’24</span>
+        <div>
+          <a class="title" href="https://doi.org/10.1145/3672199.3673886">A Hybrid Testing System on P4 Cloud Gateway</a>
+          <details class="authors"><summary>Xin Yang, Enge Song, Fuliang Li, Wanli Cao, Tian Pan, <b>Yang Song</b>, Ye Yang, Yongwang Wu, Jianyuan Lu, Bowen Yang, Xing Li, Biao Lyu, Rong Wen, Xingwei Wang, Shunmin Zhu</summary></details>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <footer>Last updated December 2026</footer>
+
+</main>
+</body>
+</html>
